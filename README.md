@@ -1,16 +1,10 @@
-Perfect. Below is a **professional, recruiter-grade README** tailored for your project and experience level.
-
-You can copy this directly into `README.md`.
-
----
-
 # 🚀 Android Offline-First Product Catalog
 
 A production-grade **Offline-First Product Catalog App** built using modern Android architecture principles including **Clean Architecture, Paging 3, RemoteMediator, Room, Kotlin Flow, and Jetpack Compose**.
 
 This project demonstrates scalable architecture, reactive state management, and real-world pagination with offline caching.
 
----
+<br>
 
 ## 📱 Features
 
@@ -24,7 +18,7 @@ This project demonstrates scalable architecture, reactive state management, and 
 * ✅ Error handling + Retry
 * ✅ Multi-module clean architecture
 
----
+<br>
 
 ## 🏗 Architecture Overview
 
@@ -61,7 +55,7 @@ UI (Compose)
 
 Room acts as the **Single Source of Truth**.
 
----
+<br>
 
 ## 🔥 Key Technical Highlights
 
@@ -72,7 +66,6 @@ Room acts as the **Single Source of Truth**.
 * UI observes database via PagingSource
 * Works offline with cached data
 
----
 
 ### Paging 3 + RemoteMediator
 
@@ -81,7 +74,6 @@ Room acts as the **Single Source of Truth**.
 * Automatic retry support
 * LoadState-based UI feedback
 
----
 
 ### Reactive Search (Flow Mastery)
 
@@ -90,7 +82,7 @@ Room acts as the **Single Source of Truth**.
 * `flatMapLatest` to cancel previous requests
 * Automatic Pager recreation
 
----
+
 
 ### Structured Concurrency
 
@@ -99,7 +91,7 @@ Room acts as the **Single Source of Truth**.
 * No GlobalScope
 * Proper coroutine lifecycle usage
 
----
+
 
 ### Error Handling
 
@@ -110,7 +102,7 @@ Room acts as the **Single Source of Truth**.
   * Unexpected errors
 * Clean UI-friendly messaging
 
----
+
 
 ## 🛠 Tech Stack
 
@@ -124,15 +116,16 @@ Room acts as the **Single Source of Truth**.
 * Kotlin Flow
 * Coroutines
 
----
+<br>
 
 ## 📸 Screenshots
 
-| Product List                  | Detail Screen                     | Offline State                       |
-| ----------------------------- | --------------------------------- | ----------------------------------- |
+| Product List | Detail Screen | Offline State |
+|--------------|--------------|---------------|
 | ![List](screenshots/list.png) | ![Detail](screenshots/detail.png) | ![Offline](screenshots/offline.png) |
 
----
+
+<br>
 
 ## 📦 Why This Project?
 
@@ -147,7 +140,7 @@ This project is built to demonstrate:
 
 This is not a demo CRUD app — it reflects real-world Android app structure.
 
----
+<br>
 
 ## 🚀 How to Run
 
@@ -159,7 +152,7 @@ This is not a demo CRUD app — it reflects real-world Android app structure.
 API used:
 [https://dummyjson.com/](https://dummyjson.com/)
 
----
+<br>
 
 ## 🧠 Future Improvements
 
@@ -170,11 +163,11 @@ API used:
 * UI animation polish
 * Dependency Injection with Hilt
 
----
+<br>
 
 ## 👨‍💻 Author
 
 Jagdish Bhavsar
 Lead Android Engineer
 
----
+<br>
